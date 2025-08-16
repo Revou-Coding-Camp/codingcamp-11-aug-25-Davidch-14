@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Website</title>
+    <link rel="stylesheet" href="css\style.css">
+        
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">PT. Teknologi Maju</div>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#" onclick="showPage('home')" class="active">Home</a></li>
+                    <li><a href="#" onclick="showPage('profile')">our profile</a></li>
+                    <li><a href="#" onclick="scrollToSection('discount')">Discount</a></li>
+                    <li><a href="#" onclick="scrollToSection('portfolio')">Our Headquarter</a></li>
+                    <li><a href="#" onclick="scrollToSection('contact')">contact us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Home Page -->
+        <div id="home" class="page-section active">
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <h1 class="welcome-title">Hi <span id="userName"></span>, Welcome To Website</h1>
+                <p class="welcome-subtitle">Dengan pengalaman bertahun-tahun di industri teknologi, kami memahami bahwa setiap bisnis memiliki kebutuhan unik yang memerlukan pendekatan khusus. Tim ahli kami siap memberikan konsultasi mendalam untuk menganalisis tantangan bisnis Anda dan merancang strategi teknologi yang tepat sasaran. Dari pengembangan aplikasi mobile hingga implementasi sistem enterprise, kami berkomitmen untuk menghadirkan solusi yang tidak hanya memenuhi kebutuhan saat ini, tetapi juga dapat beradaptasi dengan perkembangan bisnis Anda di masa mendatang.</p>
+            </section>
+
+            <!-- Discount Section -->
+            <section id="discount" class="discount-section">
+                <h2 class="discount-title">DISCOUNT</h2>
+                <p class="discount-text">Manfaatkan kesempatan terbatas ini untuk mendapatkan akses ke layanan teknologi premium dengan harga yang lebih terjangkau. Paket spesial kami mencakup konsultasi gratis, analisis kebutuhan bisnis, dan diskon hingga 30% untuk implementasi solusi teknologi pilihan Anda. Penawaran ini berlaku untuk klien baru yang mendaftar dalam 30 hari ke depan. Jangan lewatkan kesempatan untuk mentransformasi bisnis Anda dengan investasi teknologi yang cerdas dan efisien. Hubungi tim kami sekarang untuk mendapatkan proposal khusus yang disesuaikan dengan budget dan kebutuhan spesifik perusahaan Anda.</p>
+            </section>
+
+            <!-- Headquarter Section -->
+            <section id="portfolio" class="headquarter-section">
+                <h2 class="section-title">Our Headquarter</h2>
+                <div class="headquarter-grid">
+                    <div class="headquarter-item">
+                        <div class="headquarter-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/790c4f9b-282a-49ea-9615-dfe613649b94.png" alt="Modern Jakarta skyline with skyscrapers and urban development representing our Jakarta headquarters location" />
+                        </div>
+                        <h3 class="headquarter-name">Jakarta</h3>
+                    </div>
+                    <div class="headquarter-item">
+                        <div class="headquarter-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f4519635-e784-45d9-affa-893362537942.png" alt="Beautiful Bandung cityscape with mountains in the background showing our Bandung office location" />
+                        </div>
+                        <h3 class="headquarter-name">Bandung</h3>
+                    </div>
+                    <div class="headquarter-item">
+                        <div class="headquarter-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/7c03914a-d5fd-41db-8eec-da8d4b7464b8.png" alt="Surabaya commercial district with modern buildings representing our Surabaya branch office" />
+                        </div>
+                        <h3 class="headquarter-name">Surabaya</h3>
+                    </div>
+                    <div class="headquarter-item">
+                        <div class="headquarter-image">
+                            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/f4519635-e784-45d9-affa-893362537942.png" alt="Beautiful Bandung cityscape with mountains in the background showing our Bandung office location" />
+                        </div>
+                        <h3 class="headquarter-name">bali</h3>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="contact-section">
+                <h2 class="section-title">Message Us</h2>
+                <div class="contact-container">
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                                <div class="error" id="nameError">Nama harus diisi</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="company">Company</label>
+                                <input type="text" id="company" name="company" required>
+                                <div class="error" id="companyError">Nama perusahaan harus diisi</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="position">Position</label>
+                                <select id="position" name="position" required>
+                                    <option value="">Pilih Posisi</option>
+                                    <option value="CEO">CEO</option>
+                                    <option value="Manager">Manager</option>
+                                    <option value="Developer">Developer</option>
+                                    <option value="Designer">Designer</option>
+                                    <option value="Other">Lainnya</option>
+                                </select>
+                                <div class="error" id="positionError">Posisi harus dipilih</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" required></textarea>
+                                <div class="error" id="messageError">Pesan harus diisi</div>
+                            </div>
+                            
+                            <button type="submit" class="submit-btn">Send</button>
+                        </form>
+                        
+                        <div id="formResults" class="form-results">
+                            <h4>Data yang Dikirim:</h4>
+                            <div id="resultContent"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info">
+                        <h3>Contact Information</h3>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="contact-icon">📍</span>
+                                <span>Jl. Teknologi No. 123, Jakarta Selatan</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📞</span>
+                                <span>+62 21 1234 5678</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <span>info@teknologimaju.com</span>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">🌐</span>
+                                <span>www.teknologimaju.com</span>
+                            </div>
+                        </div>
+                        
+                        <div class="map-placeholder">
+                            <span>🗺️ Map Location</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Profile Page -->
+        <div id="profile" class="page-section">
+            <!-- Profile Banner -->
+            <section class="profile-banner">
+                <div class="banner-content">
+                    <h1>Tentang PT. Teknologi Maju</h1>
+                    <p>Memimpin Inovasi Digital untuk Masa Depan yang Lebih Baik</p>
+                </div>
+            </section>
+
+            <!-- About Company -->
+            <div class="profile-grid">
+                <div class="profile-card">
+                    <h3>Tentang Perusahaan</h3>
+                    <p>PT. Teknologi Maju adalah perusahaan teknologi terdepan yang didirikan pada tahun 2010 dengan visi untuk menghadirkan solusi digital inovatif bagi berbagai industri. Kami memiliki tim profesional yang berpengalaman lebih dari 10 tahun dalam mengembangkan aplikasi, sistem informasi, dan platform digital yang dapat membantu bisnis bertransformasi secara digital.</p>
+                    <p>Dengan kantor pusat di Jakarta dan cabang di Bandung serta Surabaya, kami telah melayani lebih dari 500 klien dari berbagai sektor industri termasuk perbankan, retail, manufaktur, dan pemerintahan.</p>
+                </div>
+                
+                <div class="profile-card">
+                    <h3>Keunggulan Kami</h3>
+                    <p>Kami mengutamakan kualitas, inovasi, dan kepuasan pelanggan dalam setiap project yang kami kerjakan. Tim ahli kami selalu menggunakan teknologi terkini dan metodologi pengembangan yang telah teruji untuk memastikan hasil yang optimal.</p>
+                    <p>Komitmen kami terhadap excellence telah membuat PT. Teknologi Maju menjadi partner teknologi terpercaya bagi banyak perusahaan besar di Indonesia.</p>
+                </div>
+
+                <div class="profile-card">
+                    <h3>Kenapa harus memilih kami</h3>
+                    <p>Kepercayaan klien adalah aset terbesar kami. Dengan track record yang solid dalam menangani proyek-proyek teknologi skala kecil hingga enterprise, kami telah membantu ratusan perusahaan mencapai efisiensi operasional yang optimal. Tim developer dan konsultan teknologi kami terdiri dari profesional bersertifikat dengan keahlian di berbagai bidang seperti cloud computing, artificial intelligence, cybersecurity, dan digital transformation. Kami tidak hanya mengembangkan solusi, tetapi juga memberikan training dan support berkelanjutan untuk memastikan tim Anda dapat memaksimalkan manfaat dari investasi teknologi yang telah dibuat.</p>
+                </div>
+
+                <div class="profile-card">
+                    <h3>Call To Action</h3>
+                    <p>Siap untuk memulai transformasi digital bisnis Anda? Jadwalkan konsultasi gratis dengan tim ahli kami hari ini. Dapatkan assessment mendalam tentang kebutuhan teknologi perusahaan Anda dan rekomendasi solusi yang paling sesuai dengan tujuan bisnis Anda. Bersama-sama, mari kita wujudkan visi digital perusahaan Anda menjadi kenyataan.</p>
+                </div>
+            </div>
+
+            <!-- Vision & Mission -->
+            <section class="vision-mission">
+                <h2 class="section-title">Visi & Misi Perusahaan</h2>
+                <div class="vm-grid">
+                    <div class="vm-item">
+                        <h4>🎯 VISI</h4>
+                        <p>Menjadi perusahaan teknologi terdepan di Indonesia yang mampu menghadirkan solusi digital inovatif dan berkelanjutan untuk memajukan perekonomian digital nasional serta menciptakan ekosistem teknologi yang berdampak positif bagi masyarakat luas.</p>
+                    </div>
+                    
+                    <div class="vm-item">
+                        <h4>🚀 MISI</h4>
+                        <p>• Mengembangkan solusi teknologi yang user-friendly dan sesuai kebutuhan klien<br>
+                        • Memberikan layanan berkualitas tinggi dengan standar internasional<br>
+                        • Membangun ekosistem digital yang sustainable dan scalable<br>
+                        • Mengembangkan SDM teknologi berkualitas melalui training dan development<br>
+                        • Berkontribusi aktif dalam transformasi digital Indonesia</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <script src="js\script.js"></script>
+       
+</body>
+</html>
+
